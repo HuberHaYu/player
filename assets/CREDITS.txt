@@ -66,3 +66,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Store picker
+Bilibili TV - Simple Icons, https://github.com/simple-icons/simple-icons/blob/develop/icons/bilibili.svg
+Google Play - https://github.com/gilbarbara/logos/blob/main/logos/google-play-icon.svg
+Marks belong to their respective owners.
+Close and next glyphs - SalamPlayer ModalUi.Glyph
