@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://player.huberhayu.com/sitemap.xml
